@@ -1,0 +1,15 @@
+body {
+  font-family: Arial;
+}
+
+.navbar {
+  background: #0a66c2;
+  color: white;
+  padding: 10px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px;
+}
